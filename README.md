@@ -1,6 +1,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.1186/s12859-020-3363-7.svg)](https://doi.org/10.1186/s12859-020-3363-7)
 ![Twitter Follow](https://img.shields.io/twitter/follow/LauLauThom?style=social)
 
+__NEWS__ : Multi-Template Matching is currently compatible with Fiji-stable, but not Fiji-latest ! (see this [discussion](https://github.com/joheras/IJ-OpenCV/pull/29))
+
 # Installation
 
 ## Via the Fiji updater
